@@ -1,5 +1,5 @@
-# NMSU Student Driver
-**1.) As an NMSU student driver, I want to be notified of available parking spot.**
+# 1. NMSU Student Driver
+**As an NMSU student driver, I want to be notified of available parking spot.**
 
 Effort Estimation :8 
 
@@ -8,8 +8,8 @@ Elaboration: I often struggle to find parking spots on campus, especially during
 Acceptance test: To see the availability parking spot to the type of permit that the user has. User choose the parking lot that they wanted to parked in.
 
  
-# NMSU Parking Enforcer Officer
-**2.) As a parking enforcement officer, I want to be notified when vehicle is parked incorrect so that I can give them a parking citation.**
+# 2. NMSU Parking Enforcer Officer
+**As a parking enforcement officer, I want to be notified when vehicle is parked incorrect so that I can give them a parking citation.**
 
 Effort Estimation: 2
 
@@ -18,8 +18,8 @@ Elaboration: As a parking enforcement officer, it's crucial for me to quickly id
 Acceptance Test: I should be directed to a user-reported parking violation and by able to accurately identifies and displays locations where vehicle are reports as parked incorrectly by users.
 
 
-# NMSU Visitor / Guest
-**3.) As a visitor/guest on campus, I want to be notified what parking permit I require to park so that I can carry out business on campus while avoiding a parking citation.**
+# 3. NMSU Visitor / Guest
+**As a visitor/guest on campus, I want to be notified what parking permit I require to park so that I can carry out business on campus while avoiding a parking citation.**
 
 Effort Estimation:3
 
@@ -27,8 +27,8 @@ Elaboration: As a visitor or a guest on campus may not be familiar with the park
 
 Acceptance Test: Be able to checking the the system accurately display information about available parking spots in public parking lots and specifies the required parking permit for each lot.
 
-# NMSU Future Student
-**4.) As a potential NMSU student, I want to be notified of what the parking situation at NMSU is like and where it is best to park so that I can better make an educated decision about transferring to/enrolling at NMSU. Given I am attending NMSU orientation, when I ask to find parking, I should be directed to the public parking lots.**
+# 4. NMSU Future Student
+**As a potential NMSU student, I want to be notified of what the parking situation at NMSU is like and where it is best to park so that I can better make an educated decision about transferring to/enrolling at NMSU. Given I am attending NMSU orientation, when I ask to find parking, I should be directed to the public parking lots.**
 
 Effort Estimation: 1
 
@@ -36,8 +36,8 @@ Elaboration: One of my concerns is the availability of parking on campus and the
 
 Acceptance test: To see the availability parking spot during NMSU orientation that the user has. User choose the parking lot that they wanted to parked in.
 
-# NMSU Faculty Member 
-**5.) As a faculty member, I want to be notified where there is available faculty parking so that I get to my job and perform my duties in a timely and professional manner. Given I am a faculty member of NMSU, when I ask to find parking, I should be shown information about the vacancy of the staff parking lots.**
+# 5. NMSU Faculty Member 
+**As a faculty member, I want to be notified where there is available faculty parking so that I get to my job and perform my duties in a timely and professional manner. Given I am a faculty member of NMSU, when I ask to find parking, I should be shown information about the vacancy of the staff parking lots.**
 
 Effort Estimation: 5
 
