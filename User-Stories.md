@@ -27,7 +27,7 @@ Elaboration: As a visitor or a guest on campus may not be familiar with the park
 
 Acceptance Test: Be able to checking the the system accurately display information about available parking spots in public parking lots and specifies the required parking permit for each lot.
 
-# Future NMSU Student
+# NMSU Future Student
 **4.) As a potential NMSU student, I want to be notified of what the parking situation at NMSU is like and where it is best to park so that I can better make an educated decision about transferring to/enrolling at NMSU. Given I am attending NMSU orientation, when I ask to find parking, I should be directed to the public parking lots.**
 
 Effort Estimation: 1
