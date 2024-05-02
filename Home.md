@@ -26,3 +26,11 @@ Search purpose is the search for username to see if it is registered then send b
 The parking lot purpose is to look at available parking spots and tell which user which are available then user chose spot. The system changes the spot from available to not available.
 
 Report purpose is to report parking wrong. Report the function of problem parking. Asking user what about car type, make, model, and location.
+
+
+The primary end users of the NMSU Parking Lots project are NMSU students, faculty, and staff members who require efficient access to campus parking. These users possess varying levels of technical proficiency, but all share a need for streamlined parking management solutions. While capable of providing personal information for registration, users may encounter difficulties with complex processes. Therefore, the system prioritizes simplicity and clear navigation to minimize user errors. End users must be able to easily navigate the system to check parking availability, select preferred lots, and report incorrect parking instances. Understanding potential user frustrations is crucial to designing a user-friendly product that effectively meets their needs.
+
+The NMSU Parking project aims to streamline parking processes at NMSU, enhancing convenience for students, faculty, and staff. Its core functionality includes user-friendly registration, real-time parking availability updates, and a reporting system for incorrect parking instances. The product's value proposition lies in its ability to save time and reduce frustration associated with campus parking. The minimum viable product (V1.0) will prioritize these essential features, ensuring immediate benefits for users while setting the stage for future enhancements.
+
+
+
