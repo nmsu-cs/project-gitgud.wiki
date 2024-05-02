@@ -1,4 +1,4 @@
-Sprint 1: Data Structure Setup
+# Sprint 1: Data Structure Setup
 
 Sprint Dates: March 18 - March 24
 Sprint Goals: The goal of this sprint is to implement the data structure for managing parking data. This includes setting up the foundational structures required for storing and retrieving parking information efficiently. The working software increment will demonstrate the successful implementation and testing of these data structures.
@@ -17,7 +17,7 @@ Sprint Reflection: Overall, the team worked well together to lay down the ground
 
 
 
-Sprint 2: Parking Sections Integration
+# Sprint 2: Parking Sections Integration
 
 Sprint Dates: March 25 - April 4
 Sprint Goals: The objective of this sprint is to integrate and test all parking sections within the system. This includes linking the data structures established in Sprint 1 with the various parking sections and ensuring seamless functionality across the system. The working software increment will demonstrate the successful integration and testing of these parking sections.
@@ -33,7 +33,7 @@ Pauline: Focused on creating more front end work, with a fully functioning login
 
 Sprint Reflection: The team successfully completed the integration of most parking sections, meeting the sprint goals effectively. Communication and coordination were improved compared to the previous sprint. However, there were some challenges with integration with the interface due to the complexity of the integration process. Moving forward, we aim to streamline our testing procedures to enhance efficiency.
 
-Sprint 3: Permit Validation and Parking Allocation
+# Sprint 3: Permit Validation and Parking Allocation
 
 Sprint Dates: April 5 - April 11
 Sprint Goals: This sprint aims to implement permit validation and ensure correct parking allocation based on permit type. The focus will be on integrating permit validation mechanisms into the system and developing algorithms for allocating parking spaces based on permit type. The working software increment will demonstrate the successful implementation of these features.
@@ -49,7 +49,7 @@ Pauline: Worked on the interface and implemented the back end with the front end
 
 Sprint Reflection: The team made significant progress in implementing permit validation and parking allocation features. Collaboration and task distribution were well-managed, leading to efficient progress throughout the sprint. However, there were some challenges with the complexity of the parking allocation algorithms, requiring additional time for refinement. Moving forward, we plan to streamline the algorithm development process for smoother implementation in future sprints.
 
-Sprint 4: Time-based Parking Restrictions
+# Sprint 4: Time-based Parking Restrictions
 
 Sprint Dates: April 12 - April 18
 Sprint Goals: The goal of this sprint is to develop and test time-based parking management features. This includes implementing restrictions on parking duration and enforcing time-based rules within the system. The working software increment will demonstrate the successful implementation and testing of these features.
@@ -65,7 +65,7 @@ Pauline: Pauline was focused on the interface and developed implementation for t
 
 Sprint Reflection: The team successfully implemented time-based parking restrictions, meeting the sprint goals within the scheduled timeframe. Collaboration and communication were key factors in the sprint's success, enabling efficient development and testing of the features. However, there were some challenges with fine-tuning the user interface for displaying parking duration information, requiring additional iteration. Moving forward, we plan to improve our UI design process to address these challenges more effectively.
 
-Sprint 5: Testing and Refinement
+# Sprint 5: Testing and Refinement
 
 Sprint Dates: April 19 - May 2
 Sprint Goals: This sprint focuses on conducting thorough testing, debugging issues, and refining the system for optimal performance. The primary objective is to ensure that all features implemented in previous sprints function as intended and address any identified issues or bugs. The working software increment will demonstrate a stable and refined version of the parking management system.
