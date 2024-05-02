@@ -1,6 +1,6 @@
 Project Name: NMSU Parking Lots
 
-Team member names: Desiree Gutierrez, Adam, Pauline Ros, Tyreke Hetzel
+Team member names: Desiree Gutierrez, Adam Warniment, Pauline Ros, Tyreke Hetzel
 
 Welcome to the Parking wiki!
 
