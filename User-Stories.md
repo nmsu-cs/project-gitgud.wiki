@@ -7,7 +7,7 @@ Elaboration: I often struggle to find parking spots on campus, especially during
 Acceptance test: To see the availability parking spot to the type of permit that the user has. User choose the parking lot that they wanted to parked in.
 
  
-**2.) As a parking enforcement officer, I want to be notified when vehicle is parked incorrect so that I can give them a parking citation. **
+**2.) As a parking enforcement officer, I want to be notified when vehicle is parked incorrect so that I can give them a parking citation.**
 
 Effort Estimation: 2
 
