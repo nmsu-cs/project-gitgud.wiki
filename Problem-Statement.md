@@ -6,6 +6,8 @@ At New Mexico State University, finding parking spots during peak school hours c
 # End User Profile
 
 ## Demographic
+The primary users of the NMSU parking management system include:
+- **Students:** Predominantly ages between 18-25, these users are very tech experienced and rely on 
 
 ## Capabilities
 
