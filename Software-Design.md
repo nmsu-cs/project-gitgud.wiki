@@ -3,7 +3,7 @@
 
 
 
-![image](https://github.com/nmsu-cs/project-gitgud/assets/111619604/c51bb023-bffd-49a9-bacd-f2bfe287e370)
+
 
 
 UML Explanation
