@@ -1,6 +1,11 @@
 
 ![NMSUEZPARKING](https://github.com/nmsu-cs/project-gitgud/assets/157758680/aec5def6-4802-4038-a968-2d3c00224569)
 
+
+
+![image](https://github.com/nmsu-cs/project-gitgud/assets/111619604/c51bb023-bffd-49a9-bacd-f2bfe287e370)
+
+
 UML Explanation
 The parking system consists of several major classes that are responsible for different aspects of the projects’ functionality. 
 1.	Parking Lot Class:
