@@ -1,42 +1,61 @@
-# **Project Name: NMSU Parking Lots**
+# Home
 
-**Team member names:** Desiree Gutierrez, Adam Warniment, Pauline Ros, Tyreke Hetzel
+## Project Overview: NMSU Parking Lots
 
-Our team consists of enthusiastic students skilled in various aspects of coding, all committed to the success of this project. Here's a brief overview of our expertise:
+Welcome to the NMSU Parking Lots wiki! This project is developed by a team of dedicated NMSU students committed to improving parking experiences on campus through innovative technology.
 
-**Web Development:** Our developers are skilled in creating both the front-end user interfaces and the back-end functionalities of websites, ensuring they are effective and easy to use.
+### Team Members
+- **Desiree Gutierrez**
+- **Adam Warniment**
+- **Pauline Ros**
+- **Tyreke Hetzel**
 
-**Java and Other Languages:** We specialize in Java and are well-versed in several other programming languages, which helps us tackle a variety of challenges efficiently.
+We bring diverse skills in coding and system design, crucial for the development of a comprehensive parking management system.
 
-**Specialized Skills:** Team members also possess unique skills, from database management to algorithm development, covering all the technical bases needed for our project.
+### Team Expertise
+- **Web Development**: We develop both front-end interfaces and back-end functionalities, ensuring a seamless user experience.
+- **Java and Other Programming Languages**: Our proficiency in Java and other languages enables us to tackle a variety of programming challenges.
+- **Specialized Skills**: From database management to algorithm development, our team covers all technical aspects necessary for robust system performance.
 
-# Welcome to the Parking wiki!
+## System Introduction
 
-The product will influence the students of NMSU because the function is to look at the available parking spots for popular parking spots. This will be creating a function that will ask questions of the user and see if they are registered in this program so then do have to register each time for there permit, name and type of permit. This function will have a total of these variables: This function is first name, last name, student email without @nmsu.edu (So will could look for a person without duplicate of same first and last name), NMSU parking permit number, and type of permit (North residence, commuter, and faculty). If the user is already registered to the program then the program will look for user username in order to continue the program. This also makes the product functional so that the user doesn’t feel inconvenience about input all of the information for parking.
+### Purpose
+The NMSU Parking project aims to streamline the parking process for NMSU students, faculty, and staff, enhancing overall campus accessibility and efficiency.
 
-The next question for the program is going to be which parking lot that you want to park in. In this program there is only going to show which parking lots that are available to the user parking pass. So if the user is a commuter student it will only display commuter parking lots and all parking. If it is a residential user then only display all parking lots and residential parking lots. If it is a faculty user then only display all parking lots and faculty parking lots. 
+### Core Functionalities
+- **User Registration and Management**: Simplifies the registration process by storing user information, including names, NMSU parking permit numbers, and permit types.
+- **Real-Time Parking Availability**: Shows available spots in designated parking lots based on user permits, with updates on availability status.
+- **Incident Reporting**: Allows users to report incorrect parking, enhancing enforcement and compliance.
 
-Each of the parking lots will have a tree that will store arrays that are [Parking spot number, availability of spot (Probably represented as 0 or 1)]. This idea might change. Then there is going to a report function in the program that you could report for a wrong parking. 
+### How It Works
+Users interact with the system through a series of functions designed to provide a tailored parking experience:
+- **Main Functions**: Register, Search, Parking Management, and Reporting.
+- **Parking Choices**: Depending on the user’s permit type, the system displays eligible parking lots (e.g., North Resident, Commuter).
+- **Decision Making**: Users decide whether to park or report an issue based on real-time data provided by the system.
 
-The main purpose is to send the user to different functions that the user wants to use. The type of function that the program might use is Main, Register, Search, North Resident, Parking lot, remove, all Permit, commuter Permit, User and report.
- 
-If statement and else that asked if register to the program or not.
-Yes then ask for a user username to search in the data structure for the ID. If found then look at the type of permit the user has to see which parking lot is available for use. Before asking the parking lot it will ask if “You want to park at NMSU or do you want to report an invalid parking.” Then it will go to the next section.
-No, then the program will go in a long list of questions for the user to add into the data structure that should be the registration function. 
-There is an if statement that will say if the user is currently registered in a parking lot then ask the user hour if they are currently still parking in the location. Else skip this part. 
-Register purpose is to ask user questions then send the info into a data sheet or txt file. 
+## User Interaction Flow
 
-Ask users if they have a parking permit in the nmsu else exit program  and print out “there is a free parking lot in NMSU near the pan american center. Thank for your time” Asking User “firstName, lastName, username, permit number, permit type”
-Send this array into the text file or data sheet.
-Search purpose is the search for username to see if it is registered then send back the user permit type.
+1. **Registration Check**: On initial use, users are prompted to register or log in.
+   - Registered users proceed by entering their username.
+   - New users provide their details, including permit type and contact information.
+2. **Parking or Reporting?**: Users choose whether to find parking or report a parking issue.
+3. **Parking Selection**: Eligible parking options are displayed based on the user’s permit type.
+4. **Spot Availability**: Users select from available spots, which are then updated in the system from available to occupied.
 
-The parking lot purpose is to look at available parking spots and tell which user which are available then user chose spot. The system changes the spot from available to not available.
+## Technical Design
 
-Report purpose is to report parking wrong. Report the function of problem parking. Asking user what about car type, make, model, and location.
+- **Data Handling**: User and parking data are stored and managed efficiently to ensure quick access and updates.
+- **System Navigation**: Designed with simplicity, ensuring all functionalities are accessible through intuitive interfaces and clear instructions.
 
-The primary end users of the NMSU Parking Lots project are NMSU students, faculty, and staff members who require efficient access to campus parking. These users possess varying levels of technical proficiency, but all share a need for streamlined parking management solutions. While capable of providing personal information for registration, users may encounter difficulties with complex processes. Therefore, the system prioritizes simplicity and clear navigation to minimize user errors. End users must be able to easily navigate the system to check parking availability, select preferred lots, and report incorrect parking instances. Understanding potential user frustrations is crucial to designing a user-friendly product that effectively meets their needs.
+## Value Proposition and MVP
 
-The NMSU Parking project aims to streamline parking processes at NMSU, enhancing convenience for students, faculty, and staff. Its core functionality includes user-friendly registration, real-time parking availability updates, and a reporting system for incorrect parking instances. The product's value proposition lies in its ability to save time and reduce frustration associated with campus parking. The minimum viable product (V1.0) will prioritize these essential features, ensuring immediate benefits for users while setting the stage for future enhancements.
+The NMSU Parking project delivers significant value by reducing the time and stress associated with finding parking on a busy campus. The MVP focuses on essential features:
+- **Efficient Registration**
+- **Real-Time Availability Updates**
+- **Simple Reporting of Parking Issues**
 
+These features ensure immediate improvements in parking management, with plans for further enhancements based on user feedback and system performance analysis.
 
+---
 
+Thank you for visiting our project wiki. We hope this page provides a clear understanding of the NMSU Parking Lots project and its benefits to the NMSU community.
