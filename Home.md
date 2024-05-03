@@ -10,8 +10,6 @@ Our team consists of enthusiastic students skilled in various aspects of coding,
 
 **Specialized Skills:** Team members also possess unique skills, from database management to algorithm development, covering all the technical bases needed for our project.
 
-We aim to create a functional and innovative project. Dive into our wiki to discover more about what we’re building and the progress we're making. Use the links below to explore sections detailing our project's design, implementation, and updates.
-
 # Welcome to the Parking wiki!
 
 The product will influence the students of NMSU because the function is to look at the available parking spots for popular parking spots. This will be creating a function that will ask questions of the user and see if they are registered in this program so then do have to register each time for there permit, name and type of permit. This function will have a total of these variables: This function is first name, last name, student email without @nmsu.edu (So will could look for a person without duplicate of same first and last name), NMSU parking permit number, and type of permit (North residence, commuter, and faculty). If the user is already registered to the program then the program will look for user username in order to continue the program. This also makes the product functional so that the user doesn’t feel inconvenience about input all of the information for parking.
