@@ -38,7 +38,7 @@ Sprint Velocity: 5 points
 
 **Desiree:** Desiree provided support in testing the integrated parking sections and ensuring their functionality aligned with the project requirements. (Estimated contribution: 25%)
 
-**Pauline:
+**Pauline:**
  Focused on creating more front end work, with a fully functioning login system. Interface was able to create a new user and added full functionality to front end user database. (estimated contribution: 25%)
 
 Sprint Reflection: The team successfully completed the integration of most parking sections, meeting the sprint goals effectively. Communication and coordination were improved compared to the previous sprint. However, there were some challenges with integration with the interface due to the complexity of the integration process. Moving forward, we aim to streamline our testing procedures to enhance efficiency.
